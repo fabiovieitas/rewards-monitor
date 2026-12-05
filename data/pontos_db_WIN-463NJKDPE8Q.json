@@ -407,7 +407,7 @@
     {
       "n_val": 4,
       "email": "falconedubai@outlook.com",
-      "resgates": "0",
+      "resgates": 1,
       "before": 8754,
       "after": "",
       "alias": "xaropinhodoagulha@outlook.com",
@@ -534,12 +534,12 @@
           8754
         ]
       ],
-      "resgate_em_andamento": true,
-      "resgate_pendente_gift": "Netshoes",
-      "resgate_pendente_valor": "30",
-      "resgate_pendente_data": "05/12/2026 11:23",
+      "resgate_em_andamento": false,
+      "resgate_pendente_gift": "",
+      "resgate_pendente_valor": "",
+      "resgate_pendente_data": "",
       "resgate_pendente_notas": "",
-      "resgate_pendente_info": "[Netshoes] R$ 30 05/12/2026 11:23"
+      "resgate_pendente_info": ""
     },
     {
       "n_val": 5,
