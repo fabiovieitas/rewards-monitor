@@ -539,7 +539,8 @@
       "resgate_pendente_valor": "",
       "resgate_pendente_data": "",
       "resgate_pendente_notas": "",
-      "resgate_pendente_info": ""
+      "resgate_pendente_info": "",
+      "desativada": true
     },
     {
       "n_val": 5,
