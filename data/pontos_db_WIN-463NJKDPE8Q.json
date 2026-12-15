@@ -276,15 +276,11 @@
       "n_val": 3,
       "email": "chapolineapedra@outlook.com",
       "resgates": "0",
-      "before": 9198,
-      "after": "9318",
+      "before": 9318,
+      "after": "",
       "alias": "xaropinhodoagulha@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-24",
-          1893
-        ],
         [
           "2026-09-28",
           2061
@@ -400,6 +396,10 @@
         [
           "2026-12-13",
           9198
+        ],
+        [
+          "2026-12-15",
+          9318
         ]
       ],
       "observacoes": ""
@@ -666,15 +666,11 @@
       "n_val": 6,
       "email": "joao14muitasmoradas@outlook.com",
       "resgates": "0",
-      "before": 9130,
-      "after": "9250",
+      "before": 9250,
+      "after": "",
       "alias": "isaias61antigo@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-24",
-          1923
-        ],
         [
           "2026-09-28",
           2099
@@ -790,6 +786,10 @@
         [
           "2026-12-13",
           9130
+        ],
+        [
+          "2026-12-15",
+          9250
         ]
       ]
     },
@@ -797,15 +797,11 @@
       "n_val": 7,
       "email": "galopato34@outlook.com",
       "resgates": "0",
-      "before": 8797,
-      "after": "8917",
+      "before": 8917,
+      "after": "",
       "alias": "luzdomundotrigo23@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          1818
-        ],
         [
           "2026-09-24",
           1897
@@ -921,6 +917,10 @@
         [
           "2026-12-13",
           8797
+        ],
+        [
+          "2026-12-15",
+          8917
         ]
       ]
     },
@@ -928,15 +928,11 @@
       "n_val": 8,
       "email": "joaoneurofio@outlook.com",
       "resgates": "0",
-      "before": 8532,
-      "after": "8622",
+      "before": 8622,
+      "after": "",
       "alias": "beneviderufino@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-24",
-          1959
-        ],
         [
           "2026-09-28",
           2127
@@ -1052,6 +1048,10 @@
         [
           "2026-12-13",
           8532
+        ],
+        [
+          "2026-12-15",
+          8622
         ]
       ]
     },
@@ -1059,15 +1059,11 @@
       "n_val": 9,
       "email": "luzdomundotrigo23@outlook.com",
       "resgates": "0",
-      "before": 8845,
-      "after": "8965",
+      "before": 8965,
+      "after": "",
       "alias": "joao14muitasmoradas@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-24",
-          1945
-        ],
         [
           "2026-09-28",
           2113
@@ -1183,6 +1179,10 @@
         [
           "2026-12-13",
           8845
+        ],
+        [
+          "2026-12-15",
+          8965
         ]
       ]
     },
@@ -1190,15 +1190,11 @@
       "n_val": 10,
       "email": "damaseenoivas@outlook.com",
       "resgates": "0",
-      "before": 8199,
-      "after": "8289",
+      "before": 8289,
+      "after": "",
       "alias": "galopato34@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          1772
-        ],
         [
           "2026-09-24",
           1851
@@ -1314,6 +1310,10 @@
         [
           "2026-12-13",
           8199
+        ],
+        [
+          "2026-12-15",
+          8289
         ]
       ]
     },
@@ -1321,15 +1321,11 @@
       "n_val": 12,
       "email": "galaxiaazul341@outlook.com",
       "resgates": "0",
-      "before": 8408,
-      "after": "8528",
+      "before": 8528,
+      "after": "",
       "alias": "etagloria1@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          1766
-        ],
         [
           "2026-09-24",
           1845
@@ -1445,6 +1441,10 @@
         [
           "2026-12-13",
           8408
+        ],
+        [
+          "2026-12-15",
+          8528
         ]
       ]
     },
@@ -1452,15 +1452,11 @@
       "n_val": 13,
       "email": "guguzinholindo1@outlook.com",
       "resgates": "0",
-      "before": 8101,
-      "after": "8191",
+      "before": 8191,
+      "after": "",
       "alias": "galaxiaazul341@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          1776
-        ],
         [
           "2026-09-24",
           1855
@@ -1576,6 +1572,10 @@
         [
           "2026-12-13",
           8101
+        ],
+        [
+          "2026-12-15",
+          8191
         ]
       ]
     },
@@ -1583,15 +1583,11 @@
       "n_val": 14,
       "email": "amigodojorjinho@outlook.com",
       "resgates": "0",
-      "before": 8365,
-      "after": "8485",
+      "before": 8485,
+      "after": "",
       "alias": "guguzinholindo1@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          444
-        ],
         [
           "2026-09-24",
           489
@@ -1707,6 +1703,10 @@
         [
           "2026-12-13",
           8365
+        ],
+        [
+          "2026-12-15",
+          8485
         ]
       ]
     },
@@ -1714,15 +1714,11 @@
       "n_val": 15,
       "email": "alugiana@outlook.com",
       "resgates": "0",
-      "before": 8503,
-      "after": "8623",
+      "before": 8623,
+      "after": "",
       "alias": "amigodojorjinho@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-24",
-          387
-        ],
         [
           "2026-09-28",
           1711
@@ -1838,6 +1834,10 @@
         [
           "2026-12-13",
           8503
+        ],
+        [
+          "2026-12-15",
+          8623
         ]
       ],
       "desativada": false
@@ -1846,15 +1846,11 @@
       "n_val": 16,
       "email": "ketryana@outlook.com",
       "resgates": "0",
-      "before": 7857,
-      "after": "7947",
+      "before": 7947,
+      "after": "",
       "alias": "alugiana@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          304
-        ],
         [
           "2026-09-24",
           352
@@ -1970,6 +1966,10 @@
         [
           "2026-12-13",
           7857
+        ],
+        [
+          "2026-12-15",
+          7947
         ]
       ],
       "desativada": false
@@ -1978,15 +1978,11 @@
       "n_val": 17,
       "email": "luigiania@outlook.com",
       "resgates": "0",
-      "before": 7772,
-      "after": "7862",
+      "before": 7862,
+      "after": "",
       "alias": "ketryana@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
-        [
-          "2026-09-23",
-          311
-        ],
         [
           "2026-09-24",
           356
@@ -2102,6 +2098,10 @@
         [
           "2026-12-13",
           7772
+        ],
+        [
+          "2026-12-15",
+          7862
         ]
       ],
       "desativada": false
@@ -2110,10 +2110,10 @@
       "n_val": 20,
       "email": "choferdapraia@outlook.com",
       "resgates": "0",
-      "before": 7118,
-      "after": "7196",
+      "before": 7196,
+      "after": "",
       "alias": "principemagno@outlook.com",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "points_history": [
         [
           "2026-09-18",
@@ -2230,6 +2230,10 @@
         [
           "2026-12-13",
           7118
+        ],
+        [
+          "2026-12-15",
+          7196
         ]
       ],
       "desativada": false
@@ -3690,7 +3694,7 @@
       "senha": "cfqwqkr6621",
       "resgates": "",
       "before": 2057,
-      "after": "2057",
+      "after": "",
       "desativada": false,
       "points_history": [
         [
@@ -3712,9 +3716,13 @@
         [
           "2026-12-13",
           2057
+        ],
+        [
+          "2026-12-15",
+          2057
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 53,
@@ -3722,8 +3730,8 @@
       "alias": "c.ont.asfabio123@gmail.com",
       "senha": "frosrau3788",
       "resgates": "",
-      "before": 2302,
-      "after": "2392",
+      "before": 2392,
+      "after": "",
       "desativada": false,
       "points_history": [
         [
@@ -3745,9 +3753,13 @@
         [
           "2026-12-13",
           2302
+        ],
+        [
+          "2026-12-15",
+          2392
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 54,
@@ -3755,8 +3767,8 @@
       "alias": "c.ontasfa.bio123@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 1795,
-      "after": "1891",
+      "before": 1891,
+      "after": "",
       "points_history": [
         [
           "2026-12-04",
@@ -3769,9 +3781,13 @@
         [
           "2026-12-13",
           1795
+        ],
+        [
+          "2026-12-15",
+          1891
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 55,
@@ -3779,8 +3795,8 @@
       "alias": "c.ontasfab.io123@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 1795,
-      "after": "1891",
+      "before": 1891,
+      "after": "",
       "points_history": [
         [
           "2026-12-04",
@@ -3793,9 +3809,13 @@
         [
           "2026-12-13",
           1795
+        ],
+        [
+          "2026-12-15",
+          1891
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 56,
@@ -3803,8 +3823,8 @@
       "alias": "c.ontasfabi.o123@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 1795,
-      "after": "1891",
+      "before": 1891,
+      "after": "",
       "points_history": [
         [
           "2026-12-04",
@@ -3817,9 +3837,13 @@
         [
           "2026-12-13",
           1795
+        ],
+        [
+          "2026-12-15",
+          1891
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 57,
@@ -3827,8 +3851,8 @@
       "alias": "c.ontasfabio.123@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 1798,
-      "after": "1894",
+      "before": 1894,
+      "after": "",
       "points_history": [
         [
           "2026-12-04",
@@ -3841,9 +3865,13 @@
         [
           "2026-12-13",
           1798
+        ],
+        [
+          "2026-12-15",
+          1894
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 58,
@@ -3851,8 +3879,8 @@
       "alias": "c.ontasfabio1.23@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 1795,
-      "after": "1891",
+      "before": 1891,
+      "after": "",
       "points_history": [
         [
           "2026-12-04",
@@ -3865,9 +3893,13 @@
         [
           "2026-12-13",
           1795
+        ],
+        [
+          "2026-12-15",
+          1891
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     },
     {
       "n_val": 59,
@@ -3875,8 +3907,8 @@
       "alias": "c.ontasf.abio123@gmail.com",
       "senha": "Casado123",
       "resgates": "",
-      "before": 665,
-      "after": "1918",
+      "before": 1918,
+      "after": "",
       "dia": 0,
       "vale": "Casas Bahia R$ 20",
       "desativada": false,
@@ -3897,9 +3929,13 @@
         [
           "2026-12-13",
           665
+        ],
+        [
+          "2026-12-15",
+          1918
         ]
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-15"
     }
   ],
   "VELHOS": [],
