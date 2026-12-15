@@ -301,7 +301,8 @@
           "total_pts": 65525
         }
       },
-      "total_reais_resgatados": 440.0
+      "total_reais_resgatados": 440.0,
+      "desativada": true
     },
     {
       "n_val": 2,
