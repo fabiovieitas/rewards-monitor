@@ -4,14 +4,10 @@
       "n_val": 1,
       "email": "berlianny99@outlook.com",
       "resgates": "14",
-      "before": 713,
-      "after": "80",
-      "updated_at": "2026-11-22",
+      "before": 80,
+      "after": "",
+      "updated_at": "2026-12-14",
       "points_history": [
-        [
-          "2026-09-02",
-          1226
-        ],
         [
           "2026-09-03",
           1338
@@ -127,6 +123,10 @@
         [
           "2026-11-22",
           713
+        ],
+        [
+          "2026-12-14",
+          80
         ]
       ],
       "alias": "Flordelisbrancasilva@outlook.com",
@@ -307,14 +307,10 @@
       "n_val": 2,
       "email": "afabricadossohos@outlook.com",
       "resgates": "1",
-      "before": 3207,
+      "before": 4235,
       "after": "",
-      "updated_at": "2026-11-22",
+      "updated_at": "2026-12-14",
       "points_history": [
-        [
-          "2026-09-02",
-          21449
-        ],
         [
           "2026-09-03",
           21561
@@ -430,6 +426,10 @@
         [
           "2026-11-22",
           3207
+        ],
+        [
+          "2026-12-14",
+          4235
         ]
       ],
       "alias": "lanchontedosrantonio@outlook.com",
@@ -678,20 +678,17 @@
           "total_pts": 500
         }
       },
-      "total_reais_resgatados": 235.0
+      "total_reais_resgatados": 235.0,
+      "desativada": true
     },
     {
       "n_val": 4,
       "email": "candidaeuropa@outlook.com",
       "resgates": "3",
-      "before": 3952,
+      "before": 4980,
       "after": "",
-      "updated_at": "2026-11-22",
+      "updated_at": "2026-12-14",
       "points_history": [
-        [
-          "2026-09-03",
-          10225
-        ],
         [
           "2026-09-04",
           10337
@@ -807,6 +804,10 @@
         [
           "2026-11-22",
           3952
+        ],
+        [
+          "2026-12-14",
+          4980
         ]
       ],
       "alias": "co.ntasfabio123@gmail.com",
@@ -1030,7 +1031,8 @@
           "total_pts": 7030
         }
       },
-      "total_reais_resgatados": 120.0
+      "total_reais_resgatados": 120.0,
+      "desativada": true
     },
     {
       "n_val": 6,
@@ -1248,7 +1250,8 @@
           "total_pts": 46115
         }
       },
-      "total_reais_resgatados": 290.0
+      "total_reais_resgatados": 290.0,
+      "desativada": true
     },
     {
       "n_val": 8,
@@ -3623,7 +3626,8 @@
           "total_pts": 28400
         }
       },
-      "total_reais_resgatados": 120.0
+      "total_reais_resgatados": 120.0,
+      "desativada": true
     },
     {
       "n_val": 30,
@@ -4481,14 +4485,10 @@
       "n_val": 36,
       "email": "oliviacardoso34@outlook.com",
       "resgates": "5",
-      "before": 3159,
+      "before": 3975,
       "after": "",
-      "updated_at": "2026-11-22",
+      "updated_at": "2026-12-14",
       "points_history": [
-        [
-          "2026-08-13",
-          4944
-        ],
         [
           "2026-08-16",
           5177
@@ -4604,6 +4604,10 @@
         [
           "2026-11-22",
           3159
+        ],
+        [
+          "2026-12-14",
+          3975
         ]
       ],
       "resgate_pendente_gift": "",
